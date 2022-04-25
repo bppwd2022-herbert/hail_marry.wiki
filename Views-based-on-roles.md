@@ -1,6 +1,6 @@
 IT Director
 * CRUD for staff
-* Everything for staff
+* Everything in staff
 
 STAFF
 * CRUD for students
