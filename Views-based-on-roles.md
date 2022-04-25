@@ -3,6 +3,7 @@ IT Director
 * Everything for staff
 
 STAFF
+* CRUD for students
 * inventory
   - available items
     > rental history
@@ -14,7 +15,6 @@ STAFF
     > return date
     > days over return date
 
-* CRUD for students
 
 *Ability to assign items to STUDENTS
 
