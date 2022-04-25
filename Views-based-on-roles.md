@@ -4,7 +4,8 @@ IT Director
 
 STAFF
 * CRUD for students
-* inventory
+* Ability to assign items to STUDENTS
+* Inventory
   - available items
     > rental history
   - rented items
@@ -12,11 +13,23 @@ STAFF
     > return date
   - late items
     > user
+
     > return date
+
     > days over return date
 
-
-*Ability to assign items to STUDENTS
+STUDENT
+* account details
+  - rental history
+* Inventory
+  - available items
+    > rental history
+  - rented items
+    > useri    > return date
+  - late items
+    > user
+    > return date
+    > days over return date
 
 STUDENT
 * account details
