@@ -1,5 +1,6 @@
 IT Director
 * CRUD for staff
+* CRUD for roles
 * Everything in staff
 
 STAFF
