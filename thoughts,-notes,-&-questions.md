@@ -1,11 +1,8 @@
 user has many items through roles?
 
+if @user.item.nil?
 
-
-employee
-* 
-
-
+Models need foreign keys
 
 Users
 > user has_many items
