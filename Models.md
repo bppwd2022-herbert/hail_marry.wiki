@@ -15,3 +15,7 @@ ROLES
 * id:string
 * name:string
 * description:text
+
+USER HISTORY
+* return_date:date
+* rented_date:date
