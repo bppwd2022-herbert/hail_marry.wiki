@@ -3,25 +3,26 @@ USER
 * name:string
 * e-mail:string
 * phone:integer
+* rental_id:integer
 
 ITEM
 * name:string
 * description:text
 * notes:text
 * condition:string
-* user_id:integer
+* rental_id:integer
 
 ROLES
-* id:string
 * name:string
 * description:text
 
-USER ROLES
+ROLE_USER
 * user_id:integer
+* role_id:integer
 
-
-USER HISTORY
+RENTALS
 * return_date:date
+* estimate_return_date:date
 * rented_date:date
 * user_id:integer
-
+* item_id:integer
