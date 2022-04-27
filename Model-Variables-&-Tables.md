@@ -3,14 +3,12 @@ USER
 * name:string
 * e-mail:string
 * phone:integer
-* rental_id:integer
 
 ITEM
 * name:string
 * description:text
 * notes:text
 * condition:string
-* rental_id:integer
 
 ROLES
 * name:string
