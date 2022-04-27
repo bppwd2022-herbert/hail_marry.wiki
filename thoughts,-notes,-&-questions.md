@@ -25,5 +25,6 @@ user_histories
 item_histories
 > item_histories belings_to items
 > > return_date:date
+
 > > rented_date:date
 
