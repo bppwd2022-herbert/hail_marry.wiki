@@ -2,7 +2,7 @@ USER
 * id_number:integer
 * name:string
 * e-mail:string
-* phone:integer
+* phone:string
 
 ITEM
 * name:string
