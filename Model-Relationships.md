@@ -1,19 +1,23 @@
 
 if @user.item.nil?
 
-Models need foreign keys
 
 Users
-> user has_many rentals
+> has_many rentals
 > 
 > has_many items :through rentals
+> 
+> has_and_belongs_to_many roles
 
 Items
-> items belongs_to user
+> has_many rentals
+>
+> has_many users :through rentals
 
 Roles
-> roles has_and_belongs_to_many users
+> has_and_belongs_to_many users
 
 Rentals
 > belongs_to user
+> 
 > belongs to item
