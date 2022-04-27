@@ -8,7 +8,6 @@ ITEM
 * name:string
 * description:text
 * notes:text
-* condition:string
 
 ROLES
 * name:string
@@ -19,6 +18,7 @@ ROLE_USER
 * role_id:integer
 
 RENTALS
+* condition:string
 * return_date:date
 * estimate_return_date:date
 * rented_date:date
