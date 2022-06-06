@@ -9,6 +9,18 @@ ITEM
 * description:text
 * notes:text
 
+VAN
+* year:integer
+* make:string
+* model:text
+* notes:text
+
+BOOK
+* isbn_number:integer
+* title:string
+* notes:text
+* teacher:string
+
 ROLE
 * name:string
 * description:text
