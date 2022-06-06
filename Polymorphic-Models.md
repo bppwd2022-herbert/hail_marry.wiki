@@ -35,10 +35,10 @@ RENTAL
 * estimate_return_date:date
 * rented_date:date
 * user_id:integer
-* thing_id:integer
-* thing_type:string
+* rentable_id:integer
+* rentable_type:string
 
-THING
+RENTABLE
 * rental_id:integer
-* thing_id:integer
-* thing_type:string
+* rentable_id:integer
+* rentable_type:string
