@@ -1,23 +1,24 @@
 Users
 > has_many rentals
 > 
-> has_many :things :through rentals
+> has_many :rentables :through rentals
 > 
 > has_and_belongs_to_many roles
 
 Vans
-> has_many :rentals, as :thing
+> has_many :rentals, as :rentable
 
 Items
-> has_many :rentals, as :thing
+> has_many :rentals, as :rentable
 
 Books
-> has_many :rentals, as :thing
+> has_many :rentals, as :rentable
 
 Roles
 > has_and_belongs_to_many users
 
-Rentals
+Rentals* thing:string
+
 > belongs_to :user 
 > 
-> belongs to :thing, polymorphic: true
+> belongs to :rentable, polymorphic: true
