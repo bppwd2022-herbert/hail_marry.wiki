@@ -3,7 +3,7 @@ Users
 > 
 > has_many :rentables :through rentals
 > 
-> has_and_belongs_to_many roles
+> has_and_belongs_to_many :roles
 
 Vans
 > has_many :rentals, as :rentable
