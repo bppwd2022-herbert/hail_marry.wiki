@@ -11,8 +11,8 @@ ITEM
 
 VAN
 * year:integer
-* make:string
-* model:text
+* vmake:string
+* vmodel:text
 * notes:text
 
 BOOK
@@ -35,4 +35,10 @@ RENTAL
 * estimate_return_date:date
 * rented_date:date
 * user_id:integer
-* item_id:integer
+* thing_id:integer
+* thing_type:string
+
+THING
+* rental_id:integer
+* thing_id:integer
+* thing_type:string
