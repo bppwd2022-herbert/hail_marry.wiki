@@ -18,6 +18,6 @@ Roles
 > has_and_belongs_to_many users
 
 Rentals
-> belongs_to user
+> belongs_to :user 
 > 
 > belongs to :thing, polymorphic: true
