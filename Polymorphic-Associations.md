@@ -17,8 +17,7 @@ Books
 Roles
 > has_and_belongs_to_many users
 
-Rentals* thing:string
-
+Rentals
 > belongs_to :user 
 > 
 > belongs to :rentable, polymorphic: true
