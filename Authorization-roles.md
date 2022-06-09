@@ -1,10 +1,8 @@
 IT Director
-* CRUD for staff
-* CRUD for roles
-* Everything in staff
+* Unlimited access
 
 STAFF
-* CRUD for students
+* CRUD for students, teachers, and coaches
 * Ability to assign items to STUDENTS
 * Inventory
   - available items
@@ -20,6 +18,14 @@ STAFF
 
     > days over return date
 
+TEACHERS
+* account details
+  - view their rental history
+  - edit their and student's profiles
+* CRUD to books that their's
+* Ability to assign books to students
+* Ability to rent vans
+
 STUDENT
 * account details
-  - rental history
+  - view their rental history
