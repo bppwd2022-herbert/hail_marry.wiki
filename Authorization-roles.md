@@ -2,13 +2,14 @@ IT Director
 * Unlimited access
 
 STAFF
-* account details
+* Account details:
   - Ability to view all rental history
   - Ability to edit employees, teachers, coaches, students, & their own profiles
 * CRUD for items, books, vans, students, teachers, employees, & coaches
-* Ability to rent vans to themselves & teachers
-* Ability to assign books to students
-* Ability to assign items to teachers & coaches
+* Ability to rent:
+  - vans to themselves & teachers
+  - items to teachers & coaches
+  - books to students
 
 EMPLOYEE
 * Account details:
@@ -16,8 +17,8 @@ EMPLOYEE
   - Ability to edit teachers, students, & their own profiles
 * CRUD for items, books, students, teachers, & coaches
 * Ability to rent:
-  - books to students
   - items to teachers & coaches
+  - books to students
 
 TEACHER
 * Account details:
