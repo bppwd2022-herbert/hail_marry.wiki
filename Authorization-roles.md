@@ -4,34 +4,37 @@ IT Director
 STAFF
 * account details
   - Ability to view all rental history
-  - Ability to edit employees, teachers, coaches, students, and their own profiles
-* CRUD for items, books, vans, students, teachers, employees, and coaches
+  - Ability to edit employees, teachers, coaches, students, & their own profiles
+* CRUD for items, books, vans, students, teachers, employees, & coaches
 * Ability to rent vans to themselves & teachers
 * Ability to assign books to students
-* Ability to assign items to teachers and coaches
+* Ability to assign items to teachers & coaches
 
 EMPLOYEE
-* account details
-  - Ability to view books, items, students, teachers, and coaches rental history
-  - Ability to edit teachers, students, and their own profiles
-* CRUD for items, books, students, teachers, and coaches
-* Ability to assign books to students
-* Ability to assign items to teachers and coaches
+* Account details:
+  - Ability to view books, items, students, teachers, & coaches rental history
+  - Ability to edit teachers, students, & their own profiles
+* CRUD for items, books, students, teachers, & coaches
+* Ability to rent:
+  - books to students
+  - items to teachers & coaches
 
 TEACHER
-* account details
-  - Ability to view items, books, students, and their own rental history
-  - Ability to edit students and their own profiles
-* CRUD to books that are their's
-* Ability to assign books to students
+* Account details:
+  - Ability to view items, books, students, & their own rental history
+  - Ability to edit students & their own profiles
+* CRUD to books that belong to them
+* Ability to rent books that belong to them to students
 
 COACH
-* account details
-  - Ability to view their rental history
-  - Ability to view vans rental history
-  - Ability to edit students and their own profiles
-* Ability to rent vans
+* Account details:
+  - Ability to view vans, items, books, students, & their own rental history
+  - Ability to edit students & their own profiles
+* CRUD to books that belong to them
+* Ability to rent:
+  - books that belong to them to students
+  - vans to themselves
 
 STUDENT
-* account details
+* Account details:
   - Ability to view their rental history
